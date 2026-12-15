@@ -1,40 +1,14 @@
-```text
-###  #  #  ##  #  #    ### ####  ##  #  # #### #### ###   ##
-#  # #  # #  # ## #   #     ##  #  # #  # #     ##  #  # #  #
-###   ##  #### # ##    ##   ##  #  # #  # ###   ##  ###  ####
-# #   ##  #  # #  #      #  ##  # ## #  # #     ##  # #  #  #
-#  #  ##  #  # #  #   ###  ####  ###  ##  #### #### #  # #  #
-```
+![Ryan Siqueira, full stack developer and Computer Science student in Brazil. ASCII profile card.](./profile-card.svg)
 
-```text
-$ whoami
-Computer Science student in Brazil and full stack developer.
-I build backend services, APIs, and automation tools.
+### Projects
 
-Seeking my first role as a software development intern
-or junior full stack / backend developer.
-```
+- **Quality 10** · Car wash management and automation
+- **RyansGym** · Workout, nutrition, and weight tracker
+- **AI Sender** · WhatsApp automation
 
-```text
-$ ls projects
-Quality 10  [private]  Car wash management and automation
-RyansGym    [private]  Workout, nutrition, and weight tracker
-AI Sender   [private]  WhatsApp automation
-```
+All three projects are private.
 
-```text
-$ cat stack.txt
-Languages   Python, TypeScript, JavaScript, SQL
-Backend     FastAPI, Node.js, SQLite, Alembic
-Frontend    React, Vite, HTML, CSS
-Tools       Docker, Git, Linux, Playwright
-```
-
-```text
-$ contact
-```
-
-[`Portfolio`][portfolio] `|` [`LinkedIn`][linkedin] `|` [`Email`][email]
+[Portfolio][portfolio] · [LinkedIn][linkedin] · [Email][email]
 
 [portfolio]: https://ryan-siqueira-dev.github.io/
 [linkedin]: https://www.linkedin.com/in/ryan-s-4a6360351/

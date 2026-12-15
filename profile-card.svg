@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" role="img" aria-labelledby="title desc">
+  <title id="title">Ryan Siqueira | Full stack developer</title>
+  <desc id="desc">ASCII portrait and Neofetch-style profile. Computer Science student in Brazil focused on backend, APIs and automation. Seeking an internship or junior developer role. Languages: Python, TypeScript, JavaScript and SQL. Stack: FastAPI, Node.js, SQLite, Alembic, React, Vite, HTML, CSS, Docker, Git, Linux and Playwright.</desc>
+  <style>
+    text { font-family: ui-monospace, 'DejaVu Sans Mono', monospace; fill: #dbe5f1 }
+    .frame { fill: #101722; stroke: #38475b }
+    .rule { stroke: #38475b }
+    .accent, .portrait text { fill: #79e4ca }
+    .muted { fill: #a0aec2 }
+    .cursor { fill: #79e4ca; animation: blink 1.3s steps(1) infinite }
+    @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none } }
+    @media (prefers-color-scheme: light) {
+      text { fill: #1d2939 }
+      .frame { fill: #f5f9fc; stroke: #c1cddb }
+      .rule { stroke: #c1cddb }
+      .accent, .portrait text, .cursor { fill: #006c58 }
+      .muted { fill: #56677b }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="759" height="379" rx="13" class="frame"/>
+  <path d="M1 45.5H759 M302.5 75V349 M326 122.5H734" fill="none" class="rule"/>
+  <circle cx="24" cy="23" r="4" fill="#ec7c85"/>
+  <circle cx="38" cy="23" r="4" fill="#dbb866"/>
+  <circle cx="52" cy="23" r="4" fill="#58b994"/>
+  <text x="380" y="27" text-anchor="middle" class="muted" font-size="12">ryan@github: ~</text>
+  <g class="portrait" font-size="9.5" xml:space="preserve">
+    <text x="26" y="104">                 ..,,,,::,.                </text>
+    <text x="26" y="114">            .,,,:irrrrri;isri:.            </text>
+    <text x="26" y="124">         .,;irXrirrrssXXsssrrrsr:.         </text>
+    <text x="26" y="134">       ..,;A53Mh5AssXssssrrsssXXss:.       </text>
+    <text x="26" y="144">     .:;,:rhHGGGGH3AXXXXsXXXXXssr;,,.      </text>
+    <text x="26" y="154">    :i;::;5GS##999#Gh2AsssXsssrii:,...     </text>
+    <text x="26" y="164">   :sr::.iGGGSSSSS###SHh2Xsrrrsr;;,...,,   </text>
+    <text x="26" y="174">  :rsi,..XGMhh3225MS##SGM2ssX5Arsri,..,i,  </text>
+    <text x="26" y="184"> ,sAXX;  AGHHHGSHMhH#9GHhhMGHMMhMhX,..ir;. </text>
+    <text x="26" y="194"> i5555Ass2GGh35X5HMHSSGHMM5A33hHHG2,,;XXX; </text>
+    <text x="26" y="204">.;iiiirhGHS#SHHMGSGG#SHGGGMhMhHSSG333;;;i:.</text>
+    <text x="26" y="214">.:;;;;;hGHS#99999SHG#SHHS##9999#SGHGh;;;;:.</text>
+    <text x="26" y="224">.sAAAAAHSHGS#####GHG#SGHG###9###GGHHM2222X:</text>
+    <text x="26" y="234">,23hhhhGSHHS#####HHS9#GHG#####SGGHGGh5555A:</text>
+    <text x="26" y="244">.s25555hGHMGS####M5hMMh3M####SGGHHGG35555X.</text>
+    <text x="26" y="254"> ;XXAAAA25MHGS###GMMMMGHG####SGGGhMh55555i </text>
+    <text x="26" y="264"> .issXXXXX3GHGSSGMMHHHHHHS##SGGGH3555555X, </text>
+    <text x="26" y="274">  :sXXXAAA2HHHGGh3hMMMM33hGSGHHGM3335552;  </text>
+    <text x="26" y="284">   :XXAXAAA3HMHHMMhhhhhhMHHGGHHH3333352i   </text>
+    <text x="26" y="294">    :sA25355AMHGHGGHHHHGGGGGHHMh33335A;    </text>
+    <text x="26" y="304">     ,rhMHGG:2HGSS#99999#SSGMMHM3333s:     </text>
+    <text x="26" y="314">       i5G#9;AMMHHGSGGSGGGMMHGGM33A;       </text>
+    <text x="26" y="324">         ih#:XHMhhhMhhhhhhMHGSGhX;         </text>
+    <text x="26" y="334">             ;5hMMMMMMMMMHGHhAi.           </text>
+    <text x="26" y="344">                ,;irssssr;:                </text>
+  </g>
+  <text x="326" y="89" class="accent" font-size="25" font-weight="700">Ryan Siqueira</text>
+  <text x="326" y="110" class="muted" font-size="13">Full stack developer</text>
+  <g font-size="14">
+    <text y="155"><tspan x="326" class="accent">Location</tspan><tspan class="muted"> ...</tspan><tspan x="432">Brazil</tspan></text>
+    <text y="179"><tspan x="326" class="accent">Focus</tspan><tspan class="muted"> ......</tspan><tspan x="432">Backend, APIs, automation</tspan></text>
+    <text y="203"><tspan x="326" class="accent">Studies</tspan><tspan class="muted"> ....</tspan><tspan x="432">Computer Science</tspan></text>
+    <text y="227"><tspan x="326" class="accent">Seeking</tspan><tspan class="muted"> ....</tspan><tspan x="432">Internship or junior developer role</tspan></text>
+    <text y="251"><tspan x="326" class="accent">Languages</tspan><tspan class="muted"> ..</tspan><tspan x="432">Python, TypeScript, JavaScript, SQL</tspan></text>
+    <text y="275"><tspan x="326" class="accent">Backend</tspan><tspan class="muted"> ....</tspan><tspan x="432">FastAPI, Node.js, SQLite, Alembic</tspan></text>
+    <text y="299"><tspan x="326" class="accent">Frontend</tspan><tspan class="muted"> ...</tspan><tspan x="432">React, Vite, HTML, CSS</tspan></text>
+    <text y="323"><tspan x="326" class="accent">Tools</tspan><tspan class="muted"> ......</tspan><tspan x="432">Docker, Git, Linux, Playwright</tspan></text>
+  </g>
+  <text x="326" y="351" class="accent" font-size="14">$</text>
+  <rect x="342" y="340" width="8" height="13" class="cursor"/>
+</svg>
