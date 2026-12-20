@@ -1,4 +1,17 @@
-![Ryan Siqueira, full stack developer and Computer Science student in Brazil. ASCII profile card.](./profile-card.svg)
+```text
+ ____  __   __   _    _   _
+|  _ \ \ \ / /  / \  | \ | |
+| |_) | \ V /  / _ \ |  \| |
+|  _ <   | |  / ___ \| |\  |
+|_| \_\  |_| /_/   \_\_| \_|
+
+     RYAN SIQUEIRA DA ROSA
+
+ryan@linux:~$ whoami
+
+Full Stack Developer
+Computer Science Student | Brazil
+```
 
 ### Projects
 
@@ -13,3 +26,7 @@ All three projects are private.
 [portfolio]: https://ryan-siqueira-dev.github.io/
 [linkedin]: https://www.linkedin.com/in/ryan-s-4a6360351/
 [email]: mailto:ryan.siqueira.dev@gmail.com
+
+```text
+ryan@linux:~$ _
+```
